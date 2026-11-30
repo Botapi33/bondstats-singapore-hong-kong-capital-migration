@@ -1,9 +1,9 @@
 {
   "schema": "bondstats-capital-migration-v2",
-  "generated_at": "2026-11-29T15:34:59.031Z",
+  "generated_at": "2026-11-30T19:15:48.930Z",
   "as_of": "2026-08",
-  "singapore_score": 43,
-  "hong_kong_score": 57,
+  "singapore_score": 47,
+  "hong_kong_score": 53,
   "confidence": 100,
   "coverage": 4,
   "verdict": {
@@ -12,18 +12,18 @@
   },
   "channels": {
     "banking": {
-      "score": -0.34833292171900787,
+      "score": -0.19726245871674597,
       "label": "Hong Kong stronger",
-      "detail": "relative 3m momentum -1.39 pp"
+      "detail": "relative 3m momentum -0.79 pp"
     },
     "crossborder": {
-      "score": -0.03828128739311598,
+      "score": 0.02489405656559418,
       "label": "Near balance",
-      "detail": "relative 3m momentum -0.15 pp"
+      "detail": "relative 3m momentum +0.10 pp"
     },
     "persistence": {
       "label": "Unconfirmed",
-      "detail": "12m relative momentum: banking -1.65 pp; cross-border +1.75 pp"
+      "detail": "12m relative momentum: banking -3.29 pp; cross-border +2.80 pp"
     },
     "confidence": {
       "label": "100%",
@@ -49,14 +49,14 @@
     }
   ],
   "raw": {
-    "sg_banking_3m": 1.0819221447285088,
+    "sg_banking_3m": 1.6862039967375564,
     "hk_banking_3m": 2.4752538316045403,
-    "sg_crossborder_3m": 3.384665863116032,
+    "sg_crossborder_3m": 3.6373672389508727,
     "hk_crossborder_3m": 3.537791012688496,
-    "relative_banking_3m": -1.3933316868760315,
-    "relative_banking_12m": -1.6531270055614833,
-    "relative_crossborder_3m": -0.15312514957246393,
-    "relative_crossborder_12m": 1.7465851375367372
+    "relative_banking_3m": -0.7890498348669839,
+    "relative_banking_12m": -3.2940739940641173,
+    "relative_crossborder_3m": 0.09957622626237672,
+    "relative_crossborder_12m": 2.7972877979700606
   },
   "history": [
     {
