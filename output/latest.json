@@ -1,9 +1,9 @@
 {
   "schema": "bondstats-capital-migration-v2",
-  "generated_at": "2026-12-03T07:24:29.202Z",
-  "as_of": "2026-08",
-  "singapore_score": 47,
-  "hong_kong_score": 53,
+  "generated_at": "2026-12-04T14:52:26.386Z",
+  "as_of": "2026-09",
+  "singapore_score": 51,
+  "hong_kong_score": 49,
   "confidence": 100,
   "coverage": 4,
   "verdict": {
@@ -12,18 +12,18 @@
   },
   "channels": {
     "banking": {
-      "score": -0.19726245871674597,
+      "score": -0.12215458575611238,
       "label": "Hong Kong stronger",
-      "detail": "relative 3m momentum -0.79 pp"
+      "detail": "relative 3m momentum -0.49 pp"
     },
     "crossborder": {
-      "score": 0.02489405656559418,
-      "label": "Near balance",
-      "detail": "relative 3m momentum +0.10 pp"
+      "score": 0.15580767599934764,
+      "label": "Singapore stronger",
+      "detail": "relative 3m momentum +0.62 pp"
     },
     "persistence": {
       "label": "Unconfirmed",
-      "detail": "12m relative momentum: banking -3.29 pp; cross-border +2.80 pp"
+      "detail": "12m relative momentum: banking -4.84 pp; cross-border +2.44 pp"
     },
     "confidence": {
       "label": "100%",
@@ -36,8 +36,8 @@
       "class": "negative"
     },
     {
-      "label": "No clear divergence",
-      "class": "neutral"
+      "label": "Singapore confirmation",
+      "class": "positive"
     },
     {
       "label": "Not confirmed across windows",
@@ -50,19 +50,15 @@
   ],
   "raw": {
     "sg_banking_3m": 1.6862039967375564,
-    "hk_banking_3m": 2.4752538316045403,
+    "hk_banking_3m": 2.174822339762006,
     "sg_crossborder_3m": 3.6373672389508727,
-    "hk_crossborder_3m": 3.537791012688496,
-    "relative_banking_3m": -0.7890498348669839,
-    "relative_banking_12m": -3.2940739940641173,
-    "relative_crossborder_3m": 0.09957622626237672,
-    "relative_crossborder_12m": 2.7972877979700606
+    "hk_crossborder_3m": 3.014136534953482,
+    "relative_banking_3m": -0.4886183430244495,
+    "relative_banking_12m": -4.840816545215866,
+    "relative_crossborder_3m": 0.6232307039973906,
+    "relative_crossborder_12m": 2.438429318952796
   },
   "history": [
-    {
-      "period": "2025-11",
-      "score": 74
-    },
     {
       "period": "2025-12",
       "score": 65
@@ -102,6 +98,10 @@
     {
       "period": "2026-09",
       "score": 38
+    },
+    {
+      "period": "2026-10",
+      "score": 46
     }
   ],
   "sources": {
