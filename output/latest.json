@@ -1,9 +1,9 @@
 {
   "schema": "bondstats-capital-migration-v2",
-  "generated_at": "2026-12-30T14:21:44.110Z",
+  "generated_at": "2026-12-31T14:34:05.387Z",
   "as_of": "2026-09",
-  "singapore_score": 51,
-  "hong_kong_score": 49,
+  "singapore_score": 43,
+  "hong_kong_score": 57,
   "confidence": 100,
   "coverage": 4,
   "verdict": {
@@ -12,18 +12,18 @@
   },
   "channels": {
     "banking": {
-      "score": -0.12215458575611238,
-      "label": "Hong Kong stronger",
-      "detail": "relative 3m momentum -0.49 pp"
+      "score": 0.08544812235422583,
+      "label": "Near balance",
+      "detail": "relative 3m momentum +0.34 pp"
     },
     "crossborder": {
-      "score": 0.15580767599934764,
-      "label": "Singapore stronger",
-      "detail": "relative 3m momentum +0.62 pp"
+      "score": -0.49931756010048733,
+      "label": "Hong Kong stronger",
+      "detail": "relative 3m momentum -2.00 pp"
     },
     "persistence": {
       "label": "Unconfirmed",
-      "detail": "12m relative momentum: banking -4.84 pp; cross-border +2.44 pp"
+      "detail": "12m relative momentum: banking -4.64 pp; cross-border +0.67 pp"
     },
     "confidence": {
       "label": "100%",
@@ -32,12 +32,12 @@
   },
   "tests": [
     {
-      "label": "Hong Kong confirmation",
-      "class": "negative"
+      "label": "No clear divergence",
+      "class": "neutral"
     },
     {
-      "label": "Singapore confirmation",
-      "class": "positive"
+      "label": "Hong Kong confirmation",
+      "class": "negative"
     },
     {
       "label": "Not confirmed across windows",
@@ -49,14 +49,14 @@
     }
   ],
   "raw": {
-    "sg_banking_3m": 1.6862039967375564,
+    "sg_banking_3m": 2.516614829178909,
     "hk_banking_3m": 2.174822339762006,
-    "sg_crossborder_3m": 3.6373672389508727,
+    "sg_crossborder_3m": 1.0168662945515328,
     "hk_crossborder_3m": 3.014136534953482,
-    "relative_banking_3m": -0.4886183430244495,
-    "relative_banking_12m": -4.840816545215866,
-    "relative_crossborder_3m": 0.6232307039973906,
-    "relative_crossborder_12m": 2.438429318952796
+    "relative_banking_3m": 0.3417924894169033,
+    "relative_banking_12m": -4.636499150014938,
+    "relative_crossborder_3m": -1.9972702404019493,
+    "relative_crossborder_12m": 0.6658054311395887
   },
   "history": [
     {
